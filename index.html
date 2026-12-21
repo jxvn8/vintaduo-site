@@ -89,7 +89,7 @@ nav{display:flex;gap:30px}nav a{display:flex;align-items:center;min-height:44px;
 @media(max-width:799px){.serv{grid-template-columns:1fr 1fr;gap:26px 14px;padding:30px 0 34px}.serv div{align-items:flex-start;gap:12px;font-size:13px}.serv svg{width:28px;height:28px}.serv b{font-size:12px}}
 </style>
 <section class="serv" aria-label="Como comprar">
-<div><svg viewBox="0 0 24 24"><path d="M4 20l1.300-4A8 8 0 1 1 8 18.900z"/></svg><p><b>Pedido no WhatsApp</b>Preço e tamanhos na conversa</p></div>
+<div><svg viewBox="0 0 24 24"><path d="M4 20l1.300-4A8 8 0 1 1 8 18.900z"/></svg><p><b>Pedido no WhatsApp</b>Tamanhos na conversa</p></div>
 <div><svg viewBox="0 0 24 24"><rect x="3" y="5.500" width="18" height="13" rx="1.500"/><path d="M3 10h18M6.500 15h4"/></svg><p><b>Pix ou cartão</b>Taxas do link à parte</p></div>
 <div><svg viewBox="0 0 24 24"><path d="M12 3l8 4.500v9L12 21l-8-4.500v-9zM4 7.500l8 4.500 8-4.500M12 12v9"/></svg><p><b>Entrega</b>Uber Flash, 99 ou semanal</p></div>
 <div><svg viewBox="0 0 24 24"><path d="M20 12a8 8 0 1 1-2.500-5.800M20 3v4.500h-4.500"/></svg><p><b>Troca de tamanho</b>7 dias, se houver estoque</p></div></section>
@@ -100,7 +100,7 @@ nav{display:flex;gap:30px}nav a{display:flex;align-items:center;min-height:44px;
 .grade{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:calc(20*var(--u)) calc(10*var(--u))}
 .k{display:flex;flex-direction:column;align-items:center;justify-content:space-between}.k .z{display:flex;align-items:center;justify-content:center;width:min(100%,190px);min-height:44px;margin-top:14px;border:1px solid var(--cafe);font-size:12px;letter-spacing:.14em;text-transform:uppercase;text-decoration:none}@media(hover:hover){.k .z:hover{background:var(--cafe);color:#fff}}.k .z:active{background:var(--cafe);color:#fff}
 .p{width:100%;display:flex;flex-direction:column;align-items:center;border:0;background:none;padding:0;text-align:center}.p img{width:100%;aspect-ratio:36/41;object-fit:cover}
-.p span{font:400 25px/1.05 Newsreader,Georgia,serif;letter-spacing:-.02em;margin-top:4px}.p em{font-style:normal;font-size:12px;letter-spacing:.06em;text-transform:uppercase;margin-top:7px}.p small{font-size:15px;margin-top:8px}.p.e img{opacity:.45}
+.p span{font:400 25px/1.05 Newsreader,Georgia,serif;letter-spacing:-.02em;margin-top:4px}.p em{font-style:normal;font-size:12px;letter-spacing:.06em;text-transform:uppercase;margin-top:7px}.p small{font:400 20px/1 Newsreader,Georgia,serif;margin-top:10px}.rs.rs.rs{font:400 clamp(28px,calc(17*var(--u)),34px)/1 Newsreader,Georgia,serif;letter-spacing:-.01em}.p.e img{opacity:.45}
 @media(max-width:799px){.sec{padding:44px var(--m) 52px}.grade{grid-template-columns:1fr 1fr;gap:30px 10px}.p span{font-size:23px}}
 @media(min-width:560px) and (max-width:799px){.grade{grid-template-columns:repeat(3,minmax(0,1fr))}}
 @media(min-width:800px) and (max-height:500px){.grade{grid-template-columns:repeat(4,minmax(0,1fr))}}
@@ -124,7 +124,7 @@ footer{background:#e4d8c8;padding:calc(34*var(--u)) var(--m) 0}
 dialog{border:0;padding:0;background:var(--bg);color:var(--tx);width:min(940px,100%);max-width:100%;max-height:100dvh;margin:auto}dialog::backdrop{background:#2b1e12b3}
 .c>img{width:100%;max-height:52dvh;object-fit:contain}.i{padding:4px 24px 28px;display:flex;flex-direction:column;justify-content:center}
 .i h3{font-size:44px}.i .sub{font-size:16px;margin-top:10px;padding-bottom:22px;border-bottom:1px solid var(--fio)}.i .fe{font-size:12px;gap:20px 14px;margin-top:24px}.i .fe li{grid-template-columns:24px 1fr;gap:11px}
-#dp,#dt{margin-top:20px;font-size:16px}#dt{font-size:15px;margin-top:8px}.i .b{height:54px;margin-top:26px;font-size:14px}
+#dp,#dt{margin-top:20px;font-size:16px}#dp.rs{font-size:30px;margin-top:26px}#dt{font-size:15px;margin-top:8px}.i .b{height:54px;margin-top:26px;font-size:14px}
 #x{position:absolute;z-index:1;top:8px;right:8px;width:44px;height:44px;border:0;background:none;font-size:28px;line-height:1}
 @media(min-width:800px){.c{display:grid;grid-template-columns:1.15fr 1fr}.c>img{max-height:88dvh}.i{padding:44px 48px 44px 12px}}
 </style>
@@ -139,13 +139,13 @@ dialog{border:0;padding:0;background:var(--bg);color:var(--tx);width:min(940px,1
 {
 const $=i=>document.getElementById(i),el=(t,x,c)=>{const e=document.createElement(t);if(x)e.textContent=x;if(c)e.className=c;return e};
 const vis=PECAS.filter(p=>p.situacao!=="oculta"),fora=p=>p.situacao==="esgotada";
-const zap=(a,p)=>{a.textContent=fora(p)?"Me avise quando voltar":"Quero esse";a.href="https://wa.me/"+WHATSAPP+"?text="+encodeURIComponent(fora(p)?`Oi! O biquíni ${desc(p)} vai voltar?`:`Oi! Vi no site e quero o biquíni ${desc(p)}. Pode me passar o preço e os tamanhos disponíveis?`)};
+const zap=(a,p)=>{a.textContent=fora(p)?"Me avise quando voltar":"Quero esse";a.href="https://wa.me/"+WHATSAPP+"?text="+encodeURIComponent(fora(p)?`Oi! O biquíni ${desc(p)} vai voltar?`:`Oi! Vi no site e quero o biquíni ${desc(p)}. ${p.preco?"Quais tamanhos estão disponíveis?":"Pode me passar o preço e os tamanhos disponíveis?"}`)};
 const IC={aro:"M4 7c0 7 3 10 5 10s3-3 3-6c0 3 1 6 3 6s5-3 5-10",cort:"M12 4l8 14H4z",amarrar:"M12 11C7 4 3 7 4 10s5 2 8 1c3 1 7 2 8-1s-3-6-8 1zM11 12l-3 8M13 12l3 8",contas:"M8.500 8a4 4 0 1 0 0 8 4 4 0 0 0 0-8zM15.500 8a4 4 0 1 0 0 8 4 4 0 0 0 0-8z",contorno:"M4 5h16v14H4zM7 8h10v8H7z",bolinhas:"M7 6a1.6 1.6 0 1 0 .1 0zM17 6a1.6 1.6 0 1 0 .1 0zM12 11a1.6 1.6 0 1 0 .1 0zM7 16a1.6 1.6 0 1 0 .1 0zM17 16a1.6 1.6 0 1 0 .1 0z",regul:"M12 3v18M8 9h8v6H8z","nó":"M3 7c6 0 7 10 9 10s-2-10 0-10 3 10 9 10M3 17c6 0 7-10 9-10",tiras:"M3 8c6 5 12 5 18 0M3 14c6 5 12 5 18 0",listr:"M4 18L18 4M4 11l7-7M10 20L20 10M17 20l3-3",text:"M4 8c3-3 5 3 8 0s5 3 8 0M4 13c3-3 5 3 8 0s5 3 8 0M4 18c3-3 5 3 8 0s5 3 8 0"};
 const icone=t=>{t=t.toLowerCase();const k=Object.keys(IC).find(k=>k!=="aro"&&t.includes(k))||"aro",s=document.createElementNS("http://www.w3.org/2000/svg","svg"),h=document.createElementNS("http://www.w3.org/2000/svg","path");s.setAttribute("viewBox","0 0 24 24");s.setAttribute("aria-hidden","true");h.setAttribute("d",IC[k]);s.append(h);return s};
 const partes=p=>[p.nome,p.descricao||""];
 const desc=p=>p.nome+(p.descricao?` (${p.descricao.toLowerCase()})`:"");
 const lista=(u,p)=>u.replaceChildren(...(p.detalhes||[]).map(t=>{const l=el("li");l.append(icone(t),el("span",t));return l}));
-const valor=(e,p)=>{e.textContent=fora(p)?"Esgotada":p.preco||"Preço e tamanhos no WhatsApp";e.hidden=!e.textContent};
+const valor=(e,p)=>{e.textContent=fora(p)?"Esgotada":p.preco||"Preço e tamanhos no WhatsApp";e.hidden=!e.textContent;e.classList.toggle("rs",!fora(p)&&!!p.preco)};
 function cartao(p){
   const b=el("button","","p"+(fora(p)?" e":"")),i=new Image(1080,1230);b.type="button";i.loading="lazy";i.alt="";i.src="fotos/"+p.foto;const [t1,t2]=partes(p);b.append(i,el("span",t1));if(t2)b.append(el("em",t2));
   const v=fora(p)?"Esgotada":p.preco;if(v)b.append(el("small",v));b.onclick=()=>abrir(p);const k=el("div","","k"),z=el("a","","z");z.target="_blank";z.rel="noopener";zap(z,p);if(fora(p))z.textContent="Me avise";z.setAttribute("aria-label",z.textContent+": "+p.nome);k.append(b,z);return k;
