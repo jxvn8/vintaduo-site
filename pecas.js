@@ -13,7 +13,7 @@ const WHATSAPP = "5521996495579";   // só números, com 55 e DDD. Exemplo de fo
 const INSTAGRAM = "";  // sem o @
 
 const PECAS = [
-  { nome: "Lola", descricao: "Vermelho com bolinhas", foto: "lola.jpg", detalhes: ["Estampa de bolinhas","Alça regulável","Calcinha de amarrar"], closes: ["Busto","Alça","Laço","Tecido"], preco: "R$ 177,77", tamanhos: "", situacao: "disponivel" },
+  { nome: "Lola", descricao: "Poá vermelho", foto: "lola.jpg", detalhes: ["Estampa de bolinhas","Alça regulável","Calcinha de amarrar"], closes: ["Busto","Alça","Laço","Tecido"], preco: "R$ 177,77", tamanhos: "", situacao: "disponivel" },
   { nome: "Ceci", descricao: "Marrom com azul", foto: "ceci.jpg", detalhes: ["Nó central","Tiras duplas na lateral"], closes: ["Busto","Nó central","Tiras","Tecido"], preco: "R$ 147,77", tamanhos: "", situacao: "disponivel" },
   { nome: "Nara", descricao: "Azul com verde-limão", foto: "azul-limao.jpg", detalhes: ["Nó central", "Tiras duplas na lateral"], closes: ["Busto", "Nó central", "Tiras", "Tecido"], preco: "R$ 147,77", tamanhos: "", situacao: "disponivel" },
   { nome: "Madalena", descricao: "Azul com branco", foto: "azul-marinho-aro-branco.jpg", detalhes: ["Contorno branco", "Calcinha de amarrar"], closes: ["Busto", "Alça", "Laço", "Tecido"], preco: "R$ 177,77", tamanhos: "", situacao: "disponivel" },
