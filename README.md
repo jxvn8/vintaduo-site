@@ -6,4 +6,4 @@ Site da marca em https://vintaduo.com.br. Página estática, sem etapa de build:
 - `fotos/`: fotos das peças (1080×1230, fundo #F0E8DE) e closes.
 - `index.html`: página, estilos e comportamento.
 
-Para voltar atrás, reverta o commit da mudança.
+Para voltar atrás, reverta o commit da mudança: o site volta sozinho para a versão anterior.
