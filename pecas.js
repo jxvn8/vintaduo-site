@@ -10,7 +10,16 @@
 // Deixe "" no que ainda não souber: não aparece no site.
 
 const WHATSAPP = "5521996495579";   // só números, com 55 e DDD. Exemplo de formato: 5521000000000
-const INSTAGRAM = "";  // sem o @
+const INSTAGRAM = "vintaduo";  // sem o @
+
+// Tabela de medidas: tamanho, sutiã, calcinha. Deixe "" quando não houver.
+const MEDIDAS = [
+  ["PP", "34", ""],
+  ["P", "36", "40"],
+  ["M", "38/40", "42/44"],
+  ["G", "42/44", "46"],
+  ["GG", "46", "48/50"],
+];
 
 const PECAS = [
   { nome: "Lola", descricao: "Poá vermelho", foto: "lola.jpg", detalhes: ["Estampa de bolinhas","Alça regulável","Calcinha de amarrar"], closes: ["Busto","Alça","Laço","Tecido"], preco: "R$ 177,77", tamanhos: "", situacao: "disponivel" },
